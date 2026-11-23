@@ -1,0 +1,15 @@
+{
+  "name": "site-faq-assistant",
+  "version": "1.0.0",
+  "description": "Website assistant that answers visitors from your FAQ with an AI model, with rate limits, a daily budget and no API call when the FAQ has no answer.",
+  "type": "module",
+  "bin": { "site-faq-assistant": "bin/site-faq-assistant.js" },
+  "files": ["bin", "src", "public"],
+  "scripts": {
+    "start": "node bin/site-faq-assistant.js",
+    "test": "node --test test/*.test.js"
+  },
+  "engines": { "node": ">=18" },
+  "keywords": ["ai", "faq", "chatbot", "widget", "openai", "rag", "rate-limit"],
+  "license": "MIT"
+}
