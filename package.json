@@ -2,14 +2,38 @@
   "name": "site-faq-assistant",
   "version": "1.0.0",
   "description": "Website assistant that answers visitors from your FAQ with an AI model, with rate limits, a daily budget and no API call when the FAQ has no answer.",
+  "keywords": [
+    "ai",
+    "faq",
+    "chatbot",
+    "widget",
+    "openai",
+    "rag",
+    "rate-limit"
+  ],
   "type": "module",
-  "bin": { "site-faq-assistant": "bin/site-faq-assistant.js" },
-  "files": ["bin", "src", "public"],
+  "bin": {
+    "site-faq-assistant": "bin/site-faq-assistant.js"
+  },
+  "files": [
+    "bin",
+    "src",
+    "public"
+  ],
   "scripts": {
     "start": "node bin/site-faq-assistant.js",
     "test": "node --test test/*.test.js"
   },
-  "engines": { "node": ">=18" },
-  "keywords": ["ai", "faq", "chatbot", "widget", "openai", "rag", "rate-limit"],
-  "license": "MIT"
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "MIT",
+  "homepage": "https://github.com/atlasworkingdev/site-faq-assistant#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/atlasworkingdev/site-faq-assistant.git"
+  },
+  "bugs": {
+    "url": "https://github.com/atlasworkingdev/site-faq-assistant/issues"
+  }
 }
